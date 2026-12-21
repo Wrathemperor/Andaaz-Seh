@@ -2,7 +2,7 @@
 
 ### Recipes, the way they were told.
 
-![Andaaz Se homepage showing its voice-to-recipe experience](docs/assets/docs/assets/homepage)
+![Andaaz Se homepage showing its voice-to-recipe experience](docs/assets/homepage)
 
 **Andaaz Se** turns the way families actually talk about cooking into recipes that anyone can follow.
 
@@ -400,7 +400,7 @@ npm run build
 │
 ├── docs/
 │   ├── assets/
-│   │   └── andaaz-se-homepage.webp
+│   │   └── homepage (PNG)
 │   ├── PROJECT_OVERVIEW.md
 │   ├── PHASES.md
 │   ├── ENGINEERING_RULES.md
