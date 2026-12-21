@@ -2,7 +2,7 @@
 
 ### Recipes, the way they were told.
 
-![Andaaz Se homepage showing its voice-to-recipe experience](docs/assets/andaaz-se-homepage.webp)
+![Andaaz Se homepage showing its voice-to-recipe experience](docs/assets/docs/assets/Screenshot 2026-12-21 140556.png)
 
 **Andaaz Se** turns the way families actually talk about cooking into recipes that anyone can follow.
 
