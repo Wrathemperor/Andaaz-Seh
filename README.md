@@ -16,10 +16,31 @@ Even an instruction like *"thoda sa namak, bas andaaz se"* is handled carefully.
 
 Built for **Winter Hacks (WeMakeDevs × AWS)**.
 
+## Demo
+
+Watch Andaaz Se in action:
+
+<p align="center">
+  <a href="https://youtu.be/xzHESPuvKjo">
+    <img
+      src="https://img.youtube.com/vi/xzHESPuvKjo/maxresdefault.jpg"
+      alt="Watch the Andaaz Se demo"
+      width="85%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/xzHESPuvKjo">
+    <strong>▶ Watch the full demo on YouTube</strong>
+  </a>
+</p>
+
 ---
 
 ## Table of Contents
 
+- [Demo](#demo)
 - [Why Andaaz Se?](#why-andaaz-se)
 - [Features](#features)
 - [How It Works](#how-it-works)
